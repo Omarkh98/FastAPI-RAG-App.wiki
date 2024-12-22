@@ -1,0 +1,1 @@
+![Process Flow](https://github.com/Omarkh98/RAG_Models/blob/main/Process%20Flow.png)
